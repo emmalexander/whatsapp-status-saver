@@ -3,13 +3,14 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <group
-        android:scaleX="2"
-        android:scaleY="2"
-        android:translateX="30"
-        android:translateY="30">
-        <path
-            android:fillColor="#FFFFFFFF"
-            android:pathData="M5,20h14v-2H5V20zM19,9h-4V3H9v6H5l7,7L19,9z" />
-    </group>
+    <!-- Ring -->
+    <path
+        android:pathData="M54,25 A29,29 0 1,1 54,83 A29,29 0 1,1 54,25 Z"
+        android:strokeColor="#FF3DDC97"
+        android:strokeWidth="4"
+        android:fillColor="#00000000" />
+    <!-- Bookmark -->
+    <path
+        android:fillColor="#FF3DDC97"
+        android:pathData="M45,40 H63 A2,2 0 0,1 65,42 V68 L54,60 L43,68 V42 A2,2 0 0,1 45,40 Z" />
 </vector>
