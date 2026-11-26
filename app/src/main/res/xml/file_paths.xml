@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Used on Android 8–10 to share statuses read straight from storage. -->
+    <external-path name="external" path="." />
+</paths>
